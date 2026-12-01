@@ -13,7 +13,7 @@ from pyspark.sql import functions as F
 
 
 @dp.table(
-    name="retail_demo.bronze.customers",
+    name="retail_demo.bronze.customers_knowledge_club_demo",
     comment=(
         "Raw customer extracts: append-only, audit columns "
         "(_source_file, _ingested_at, _batch_date) and automatic schema evolution."
