@@ -1,4 +1,4 @@
-"""Bronze: raw append-only customer extracts from the landing volume.
+"""Bronze: raw append-only customer extracts from the landing volume .
 
 Ingestion pattern (identical for every bronze table):
   * Auto Loader streams every CSV that lands in the entity's landing folder.
